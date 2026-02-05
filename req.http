@@ -1,0 +1,61 @@
+### test user api
+GET http://localhost:4000/user/test
+
+### create user
+POST http://localhost:4000/user/create
+Content-Type: application/json
+
+{
+    "username": "abhi",
+    "mail": "abhi@gmail.com",
+    "password": "abhi123"
+}
+
+### get all users
+GET http://localhost:4000/user/users
+
+
+### test product api
+GET http://localhost:4000/product/test
+
+
+### create product 1
+POST http://localhost:4000/product/create
+Content-Type: application/json
+
+{
+    "productName": "Laptop",
+    "price": 55000,
+    "brand": "HP"
+}
+
+### create product 2
+POST http://localhost:4000/product/create
+Content-Type: application/json
+
+{
+    "productName": "Mobile",
+    "price": 25000,
+    "brand": "Samsung"
+}
+
+### create product 3
+POST http://localhost:4000/product/create
+Content-Type: application/json
+
+{
+    "productName": "Headphones",
+    "price": 3000,
+    "brand": "Boat"
+}
+
+### add laptop to cart (url reference style)
+PUT http://localhost:4000/user/user-id/6980ced30a7be856d118187f/product-id/69818f3a7877a9e07d4bbfda
+
+
+
+### get user by id
+GET http://localhost:4000/user/users/6980ced30a7be856d118187f
+
+
+
